@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Saiful Islam Sohag - Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 450px;
+            width: 100%;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, #2c3e50, #18bc9c);
+            height: 120px;
+        }
+
+        .image-container {
+            margin-top: -75px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #ffffff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-body {
+            padding: 30px 25px;
+        }
+
+        .name {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .title {
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #18bc9c;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .institution {
+            font-size: 16px;
+            color: #7f8c8d;
+            font-weight: 500;
+            margin-bottom: 25px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #eceff1;
+            margin: 20px 0;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: #2c3e50;
+            color: #ffffff;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+            box-shadow: 0 4px 6px rgba(44, 62, 80, 0.2);
+        }
+
+        .contact-btn:hover {
+            background: #1a252f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="card-header"></div>
+        
+        <div class="image-container">
+            <img src="profile.jpg" alt="Md Saiful Islam Sohag" class="profile-img">
+        </div>
+
+        <div class="card-body">
+            <h1 class="name">Md Saiful Islam Sohag</h1>
+            <p class="title">Dept. of Sciences of Hadith and Islamic Studies</p>
+            
+            <div class="divider"></div>
+            
+            <p class="institution">International Islamic University Chittagong</p>
+            
+            <a href="mailto:your-email@example.com" class="contact-btn">Get In Touch</a>
+        </div>
+    </div>
+
+</body>
+</html>
